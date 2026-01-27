@@ -16,4 +16,6 @@ public class iosActivity extends AppCompatActivity {
         setContentView(R.layout.activity_ios);
 
     }
+
+
 }
